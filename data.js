@@ -1,10 +1,10 @@
 const newsData = [
   {
-    "title": "Zero's \"30 Years\" Art Show and Video Premiere",
-    "link": "https://www.thrashermagazine.com/articles/trash/zero-s-30-years-art-show/",
+    "title": "World Skate Skateboarding Vert Open 2026: World Champions Close Out Year With Another Double Shutdown!",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3998-world-skate-skateboarding-vert-open-2026-world-champions-close-out-2026-with-another-double-shutdown.html",
     "score": 6,
     "summary": "滑板资讯",
-    "source": "Thrasher"
+    "source": "World Skate"
   },
   {
     "title": "Independent's \"Vancouver\" Premiere",
@@ -14,16 +14,37 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "World Skate Skateboarding Vert Open 2026: World Champions Close Out Year With Another Double Shutdown!",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3998-world-skate-skateboarding-vert-open-2026-world-champions-close-out-2026-with-another-double-shutdown.html",
+    "title": "Zero's \"30 Years\" Art Show and Video Premiere",
+    "link": "https://www.thrashermagazine.com/articles/trash/zero-s-30-years-art-show/",
     "score": 6,
     "summary": "滑板资讯",
-    "source": "World Skate"
+    "source": "Thrasher"
   },
   {
     "title": "Heroin X Pizzanista Eggzilla Release Party",
     "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
     "score": 4,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "San Pedro Skatepark Association Fundraiser",
+    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "In the Shop: Black Friday Bundles",
+    "link": "https://www.thrashermagazine.com/articles/trash/in-the-shop-black-friday-bundles/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Riley Pavey \"Actually Skating\" Part",
+    "link": "https://www.thrashermagazine.com/articles/trash/riley-pavey-actually-skating-part/",
+    "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
@@ -35,36 +56,15 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Kang, Leal Shut Down 2026 World Skateboarding Tour Season Finale In Japan!",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3994-kang,-leal-shut-down-2026-world-skateboarding-tour-season-ender-in-japan.html",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "World Skate"
-  },
-  {
-    "title": "Flying Low's \"Grom Jom 5\" Event",
-    "link": "https://www.thrashermagazine.com/articles/trash/flying-low-s-grom-jom-5-event/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Cold Call: Chloe Covell",
-    "link": "https://www.thrashermagazine.com/articles/videos/cold-call-chloe-covell/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Skateboarding",
+    "title": "Discipline",
     "link": "https://www.worldskate.org/skateboarding.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
   },
   {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
+    "title": "Innercity's Grand Reopening Event",
+    "link": "https://www.thrashermagazine.com/articles/events/innercity-s-grand-reopening-event/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
