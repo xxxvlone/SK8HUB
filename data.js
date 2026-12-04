@@ -1,8 +1,15 @@
 const newsData = [
   {
-    "title": "Zero's \"30 Years\" Art Show and Video Premiere",
-    "link": "https://www.thrashermagazine.com/articles/trash/zero-s-30-years-art-show/",
-    "score": 6,
+    "title": "Paul Rodriguez Shoe Release at Geometric",
+    "link": "https://www.thrashermagazine.com/articles/events/paul-rodriguez-shoe-release-at-geometric/",
+    "score": 8,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Paul Rodriguez Shoe Release at Geometric",
+    "link": "https://www.thrashermagazine.com/articles/events/paul-rodriguez-shoe-release-at-geometric/",
+    "score": 8,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
@@ -12,6 +19,20 @@ const newsData = [
     "score": 6,
     "summary": "滑板资讯",
     "source": "World Skate"
+  },
+  {
+    "title": "Zero's \"30 Years\" Art Show and Video Premiere",
+    "link": "https://www.thrashermagazine.com/articles/trash/zero-s-30-years-art-show/",
+    "score": 6,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Red Bull’s “Cannonball” Premiere Photos",
+    "link": "https://www.thrashermagazine.com/articles/red-bull-s-cannonball-premiere-photos/",
+    "score": 6,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
   },
   {
     "title": "Taiga Gimeno, Naia Laso Crowned Spain’s National Park Skateboarding Champions for 2026!",
@@ -28,45 +49,24 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Nov.6-8th PROJAM 2026",
-    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
+    "title": "Skateboarding",
+    "link": "https://www.worldskate.org/skateboarding.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
+    "title": "Barry McGee's \"Another Round\" Art Opening",
+    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Oct.9th - ADI-MISSION Shanghai",
+    "link": "https://www.kickerclub.com/2026/10/oct-9th-adi-mission-shanghai/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "KickerClub"
-  },
-  {
-    "title": "Flying Low's \"Grom Jom 5\" Event",
-    "link": "https://www.thrashermagazine.com/articles/trash/flying-low-s-grom-jom-5-event/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Henry's Florida Events",
-    "link": "https://www.thrashermagazine.com/articles/trash/henry-s-florida-events/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Exposure 2026 Coming Soon",
-    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Innercity's Grand Reopening Event",
-    "link": "https://www.thrashermagazine.com/articles/events/innercity-s-grand-reopening-event/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Tom Schaar's \"Goalie Net\" Bronson Video",
-    "link": "https://www.thrashermagazine.com/articles/trash/tom-schaar-s-goalie-net-bronson-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
   }
 ];
