@@ -42,15 +42,15 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Skateboarding",
-    "link": "https://www.worldskate.org/skateboarding.html",
+    "title": "World Skate Celebrate Annual World Skateboarding Ranking Leaders",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3993-world-skate-to-celebrate-annual-world-skateboarding-ranking-leaders.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
   },
   {
-    "title": "Braden Hoban's \"Drone\" Rockstar Energy Part",
-    "link": "https://www.thrashermagazine.com/articles/videos/braden-hoban-s-part/",
+    "title": "Henry's Florida Events",
+    "link": "https://www.thrashermagazine.com/articles/trash/henry-s-florida-events/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -63,10 +63,10 @@ const newsData = [
     "source": "KickerClub"
   },
   {
-    "title": "Dec.5th Finding Vision Tokyo",
-    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "title": "Kang, Leal Shut Down 2026 World Skateboarding Tour Season Finale In Japan!",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3994-kang,-leal-shut-down-2026-world-skateboarding-tour-season-ender-in-japan.html",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "KickerClub"
+    "source": "World Skate"
   }
 ];
