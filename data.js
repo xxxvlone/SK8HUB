@@ -7,8 +7,8 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Zero's \"30 Years\" Art Show and Video Premiere",
-    "link": "https://www.thrashermagazine.com/articles/trash/zero-s-30-years-art-show/",
+    "title": "Flying Low's \"Guitar Solo\" Video Premiere",
+    "link": "https://www.thrashermagazine.com/articles/events/flying-low-s-guitar-solo-video-premiere/",
     "score": 6,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -28,43 +28,43 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "World Skate Celebrate Annual World Skateboarding Ranking Leaders",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3993-world-skate-to-celebrate-annual-world-skateboarding-ranking-leaders.html",
+    "title": "Skateboarding",
+    "link": "https://www.worldskate.org/skateboarding.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
   },
   {
-    "title": "Jordan Trahan for Poets",
-    "link": "https://www.thrashermagazine.com/articles/trash/jordan-trahan-for-poets/",
+    "title": "Chocolate's \"Eh to D\" Tour Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/chocolate-s-eh-to-d-tour-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "DYLAN JAEB VIDEO",
-    "link": "https://www.thrashermagazine.com/articles/videos/dylan-jaeb-video/",
+    "title": "Dec.5th Finding Vision Tokyo",
+    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "KickerClub"
+  },
+  {
+    "title": "Barry McGee's \"Another Round\" Art Opening",
+    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Braden Hoban's \"Drone\" Rockstar Energy Part",
-    "link": "https://www.thrashermagazine.com/articles/videos/braden-hoban-s-part/",
+    "title": "FUNKDIEGO",
+    "link": "https://www.thrashermagazine.com/articles/videos/funkdiego/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Brian O'Dwyer's \"BOD\" Quasi Part",
-    "link": "https://www.thrashermagazine.com/articles/trash/brian-o-dwyer-s-bod-quasi-part/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "San Pedro Skatepark Association Fundraiser",
-    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
+    "title": "Krooked's \"Sweaty Taipei To Snowy Sapporo\" Tour Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/krooked-s-sweaty-taipei-to-snowy-sapporo-tour-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
