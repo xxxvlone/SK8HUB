@@ -14,15 +14,15 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Kyle Walker for VANS",
-    "link": "https://www.thrashermagazine.com/articles/videos/kyle-walker-for-vans/",
+    "title": "Heroin X Pizzanista Eggzilla Release Party",
+    "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
     "score": 4,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Heroin X Pizzanista Eggzilla Release Party",
-    "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
+    "title": "Kyle Walker for VANS",
+    "link": "https://www.thrashermagazine.com/articles/videos/kyle-walker-for-vans/",
     "score": 4,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -35,18 +35,18 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Central's \"The Return of the Living Shred\" Event",
-    "link": "https://www.thrashermagazine.com/articles/events/central-s-the-return-of-the-living-shred-event/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
     "title": "Discipline",
     "link": "https://www.worldskate.org/skateboarding.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
+  },
+  {
+    "title": "Dec.5th Finding Vision Tokyo",
+    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "KickerClub"
   },
   {
     "title": "Barry McGee's \"Another Round\" Art Opening",
@@ -56,17 +56,17 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "GX1000: Sapporo and Taipei",
-    "link": "https://www.thrashermagazine.com/articles/trash/gx1000-sapporo-and-taipei/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Dec.5th Finding Vision Tokyo",
-    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "title": "Nov.6-8th PROJAM 2026",
+    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "KickerClub"
+  },
+  {
+    "title": "Skateboarding",
+    "link": "https://www.worldskate.org/skateboarding.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
   }
 ];
