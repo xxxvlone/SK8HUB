@@ -14,13 +14,6 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Kyle Walker for VANS",
-    "link": "https://www.thrashermagazine.com/articles/videos/kyle-walker-for-vans/",
-    "score": 4,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
     "title": "Heroin X Pizzanista Eggzilla Release Party",
     "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
     "score": 4,
@@ -35,38 +28,45 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Exposure 2026 Coming Soon",
-    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Central's \"The Return of the Living Shred\" Event",
-    "link": "https://www.thrashermagazine.com/articles/events/central-s-the-return-of-the-living-shred-event/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Who Should be the 2026 Skater of the Year?",
-    "link": "https://www.thrashermagazine.com/articles/who-should-be-the-2026-skater-of-the-year/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Dec.5th Finding Vision Tokyo",
-    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "title": "Nov.6-8th PROJAM 2026",
+    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "KickerClub"
+  },
+  {
+    "title": "World Skate Celebrate Annual World Skateboarding Ranking Leaders",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3993-world-skate-to-celebrate-annual-world-skateboarding-ranking-leaders.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
+    "title": "San Pedro Skatepark Association Fundraiser",
+    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "The Follow Up: Chloe Covell",
+    "link": "https://www.thrashermagazine.com/articles/videos/the-follow-up-chloe-covell/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "GX1000: Sapporo and Taipei",
+    "link": "https://www.thrashermagazine.com/articles/trash/gx1000-sapporo-and-taipei/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Wallride's \"May May\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/wallride-s-may-may-video/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
   }
 ];
