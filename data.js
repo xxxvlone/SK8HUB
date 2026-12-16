@@ -14,15 +14,15 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Vans' Banzai Skate Invitational 2026",
-    "link": "https://www.thrashermagazine.com/articles/trash/vans-banzai-skate-invitational-2026/",
+    "title": "Heroin X Pizzanista Eggzilla Release Party",
+    "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
     "score": 4,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Heroin X Pizzanista Eggzilla Release Party",
-    "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
+    "title": "Vans' Banzai Skate Invitational 2026",
+    "link": "https://www.thrashermagazine.com/articles/trash/vans-banzai-skate-invitational-2026/",
     "score": 4,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -35,38 +35,38 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Innercity's Grand Reopening Event",
-    "link": "https://www.thrashermagazine.com/articles/events/innercity-s-grand-reopening-event/",
+    "title": "The \"Look Alive\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/the-look-alive-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "The Follow Up: Chloe Covell",
-    "link": "https://www.thrashermagazine.com/articles/videos/the-follow-up-chloe-covell/",
+    "title": "Henry's Florida Events",
+    "link": "https://www.thrashermagazine.com/articles/trash/henry-s-florida-events/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Wallride's \"May May\" Video",
-    "link": "https://www.thrashermagazine.com/articles/trash/wallride-s-may-may-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Barry McGee's \"Another Round\" Art Opening",
-    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Nov.6-8th PROJAM 2026",
-    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
+    "title": "Oct.9th - ADI-MISSION Shanghai",
+    "link": "https://www.kickerclub.com/2026/10/oct-9th-adi-mission-shanghai/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "KickerClub"
+  },
+  {
+    "title": "San Pedro Skatepark Association Fundraiser",
+    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Duplex's \"Surf N Turf\" Video",
+    "link": "https://www.thrashermagazine.com/articles/videos/duplex-s/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
   }
 ];
