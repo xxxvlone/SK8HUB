@@ -14,15 +14,15 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Vans' Banzai Skate Invitational 2026",
-    "link": "https://www.thrashermagazine.com/articles/trash/vans-banzai-skate-invitational-2026/",
+    "title": "Heroin X Pizzanista Eggzilla Release Party",
+    "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
     "score": 4,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Heroin X Pizzanista Eggzilla Release Party",
-    "link": "https://www.thrashermagazine.com/articles/trash/heroin-x-pizzanista-eggzilla-release-party/",
+    "title": "Vans' Banzai Skate Invitational 2026",
+    "link": "https://www.thrashermagazine.com/articles/trash/vans-banzai-skate-invitational-2026/",
     "score": 4,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -35,18 +35,11 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Skater of the Year 2026",
-    "link": "https://www.thrashermagazine.com/articles/skater-of-the-year-2026/",
+    "title": "Skateboarding",
+    "link": "https://www.worldskate.org/skateboarding.html",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Exposure 2026 Coming Soon",
-    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
+    "source": "World Skate"
   },
   {
     "title": "Oct.9th - ADI-MISSION Shanghai",
@@ -56,17 +49,24 @@ const newsData = [
     "source": "KickerClub"
   },
   {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
+    "title": "Duplex's \"Surf N Turf\" Video",
+    "link": "https://www.thrashermagazine.com/articles/videos/duplex-s/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Dec.5th Finding Vision Tokyo",
-    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "title": "Henry's Florida Events",
+    "link": "https://www.thrashermagazine.com/articles/trash/henry-s-florida-events/",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "KickerClub"
+    "source": "Thrasher"
+  },
+  {
+    "title": "Discipline",
+    "link": "https://www.worldskate.org/skateboarding.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
   }
 ];
