@@ -28,36 +28,36 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Discipline",
-    "link": "https://www.worldskate.org/skateboarding.html",
+    "title": "World Skate Celebrate Annual World Skateboarding Ranking Leaders",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3993-world-skate-to-celebrate-annual-world-skateboarding-ranking-leaders.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
   },
   {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
+    "title": "San Pedro Skatepark Association Fundraiser",
+    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "The \"Look Alive\" Video",
-    "link": "https://www.thrashermagazine.com/articles/trash/the-look-alive-video/",
+    "title": "Krooked's \"Rowdy\" Video",
+    "link": "https://www.thrashermagazine.com/articles/videos/krooked-s-rowdy-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
-  },
-  {
-    "title": "Skateboarding",
-    "link": "https://www.worldskate.org/skateboarding.html",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "World Skate"
   },
   {
     "title": "Oct.9th - ADI-MISSION Shanghai",
     "link": "https://www.kickerclub.com/2026/10/oct-9th-adi-mission-shanghai/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "KickerClub"
+  },
+  {
+    "title": "Dec.5th Finding Vision Tokyo",
+    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "KickerClub"
