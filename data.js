@@ -28,29 +28,22 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "The \"Look Alive\" Video",
-    "link": "https://www.thrashermagazine.com/articles/trash/the-look-alive-video/",
+    "title": "Nov.6-8th PROJAM 2026",
+    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Discipline",
-    "link": "https://www.worldskate.org/skateboarding.html",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "World Skate"
-  },
-  {
-    "title": "Krooked's \"Rowdy\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/krooked-s-rowdy-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
+    "source": "KickerClub"
   },
   {
     "title": "Lance Mountain's \"Story of Fingerboarding\" Video",
     "link": "https://www.thrashermagazine.com/articles/trash/lance-mountain-s-story-of-fingerboarding-video/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Henry's Florida Events",
+    "link": "https://www.thrashermagazine.com/articles/trash/henry-s-florida-events/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -63,8 +56,15 @@ const newsData = [
     "source": "KickerClub"
   },
   {
-    "title": "Cowtown's \"Influenced by Dirt\" Video",
-    "link": "https://www.thrashermagazine.com/articles/trash/cowtown-s-influenced-by-dirt-video/",
+    "title": "Discipline",
+    "link": "https://www.worldskate.org/skateboarding.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
+    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
+    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
