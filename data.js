@@ -28,22 +28,29 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "World Skate Celebrate Annual World Skateboarding Ranking Leaders",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3993-world-skate-to-celebrate-annual-world-skateboarding-ranking-leaders.html",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "World Skate"
-  },
-  {
-    "title": "San Pedro Skatepark Association Fundraiser",
-    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
+    "title": "The \"Look Alive\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/the-look-alive-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
+    "title": "Discipline",
+    "link": "https://www.worldskate.org/skateboarding.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
     "title": "Krooked's \"Rowdy\" Video",
     "link": "https://www.thrashermagazine.com/articles/videos/krooked-s-rowdy-video/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Lance Mountain's \"Story of Fingerboarding\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/lance-mountain-s-story-of-fingerboarding-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -56,17 +63,10 @@ const newsData = [
     "source": "KickerClub"
   },
   {
-    "title": "Dec.5th Finding Vision Tokyo",
-    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "title": "Cowtown's \"Influenced by Dirt\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/cowtown-s-influenced-by-dirt-video/",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "KickerClub"
-  },
-  {
-    "title": "Discipline",
-    "link": "https://www.worldskate.org/skateboarding.html",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "World Skate"
+    "source": "Thrasher"
   }
 ];
