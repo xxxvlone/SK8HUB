@@ -28,25 +28,25 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Krooked's \"Rowdy\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/krooked-s-rowdy-video/",
+    "title": "Skateboarding",
+    "link": "https://www.worldskate.org/skateboarding.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
+    "title": "San Pedro Skatepark Association Fundraiser",
+    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
+    "title": "Cowtown's \"Influenced by Dirt\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/cowtown-s-influenced-by-dirt-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
-  },
-  {
-    "title": "Nov.6-8th PROJAM 2026",
-    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "KickerClub"
   },
   {
     "title": "Discipline",
@@ -56,17 +56,17 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Exposure 2026 Coming Soon",
-    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
+    "title": "Barry McGee's \"Another Round\" Art Opening",
+    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Kang, Leal Shut Down 2026 World Skateboarding Tour Season Finale In Japan!",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3994-kang,-leal-shut-down-2026-world-skateboarding-tour-season-ender-in-japan.html",
+    "title": "Dec.5th Finding Vision Tokyo",
+    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "World Skate"
+    "source": "KickerClub"
   }
 ];
