@@ -28,8 +28,15 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
+    "title": "Exposure 2026 Coming Soon",
+    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Krooked's \"Rowdy\" Video",
+    "link": "https://www.thrashermagazine.com/articles/videos/krooked-s-rowdy-video/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
@@ -42,25 +49,18 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "From the World Skateboarding Tour to Skater Of The Year: Chloe Covell's Year Of Recognition!",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/4005-from-the-world-skateboarding-tour-to-skater-of-the-year-chloe-covell-s-year-of-recognition.html",
+    "title": "Dec.5th Finding Vision Tokyo",
+    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "World Skate"
+    "source": "KickerClub"
   },
   {
-    "title": "Duplex's \"Surf N Turf\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/duplex-s/",
+    "title": "Oct.9th - ADI-MISSION Shanghai",
+    "link": "https://www.kickerclub.com/2026/10/oct-9th-adi-mission-shanghai/",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Krooked's \"Rowdy\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/krooked-s-rowdy-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
+    "source": "KickerClub"
   },
   {
     "title": "The \"Look Alive\" Video",
