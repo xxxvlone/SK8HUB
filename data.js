@@ -42,6 +42,20 @@ const newsData = [
     "source": "Thrasher"
   },
   {
+    "title": "From the World Skateboarding Tour to Skater Of The Year: Chloe Covell's Year Of Recognition!",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/4005-from-the-world-skateboarding-tour-to-skater-of-the-year-chloe-covell-s-year-of-recognition.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
+    "title": "Carew Ramos for Pepper Grip",
+    "link": "https://www.thrashermagazine.com/articles/trash/carew-ramos-for-pepper-grip/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
     "title": "Oct.9th - ADI-MISSION Shanghai",
     "link": "https://www.kickerclub.com/2026/10/oct-9th-adi-mission-shanghai/",
     "score": 0,
@@ -54,19 +68,5 @@ const newsData = [
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
-  },
-  {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Flying Low's \"Guitar Solo\" Video",
-    "link": "https://www.thrashermagazine.com/articles/trash/flying-low-s-guitar-solo-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
   }
 ];
