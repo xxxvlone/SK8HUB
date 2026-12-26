@@ -28,6 +28,20 @@ const newsData = [
     "source": "World Skate"
   },
   {
+    "title": "San Pedro Skatepark Association Fundraiser",
+    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Dec.5th Finding Vision Tokyo",
+    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "KickerClub"
+  },
+  {
     "title": "SOTY Party 2026 Photos",
     "link": "https://www.thrashermagazine.com/articles/soty-party-2026-photos/",
     "score": 0,
@@ -35,36 +49,22 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Barry McGee's \"Another Round\" Art Opening",
-    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
+    "title": "Exposure 2026 Coming Soon",
+    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
-    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
+    "title": "This Old Ledge: Milano Centrale",
+    "link": "https://www.thrashermagazine.com/articles/videos/this-old-ledge-milano-centrale/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Carew Ramos for Pepper Grip",
-    "link": "https://www.thrashermagazine.com/articles/trash/carew-ramos-for-pepper-grip/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Nov.6-8th PROJAM 2026",
-    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "KickerClub"
-  },
-  {
-    "title": "From the World Skateboarding Tour to Skater Of The Year: Chloe Covell's Year Of Recognition!",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/4005-from-the-world-skateboarding-tour-to-skater-of-the-year-chloe-covell-s-year-of-recognition.html",
+    "title": "Skateboarding",
+    "link": "https://www.worldskate.org/skateboarding.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
