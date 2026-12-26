@@ -28,45 +28,45 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Tired's \"Minor Theft Bike\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/tired-s-minor-theft-bike-video/",
+    "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
+    "link": "https://www.thrashermagazine.com/articles/events/the-art-of-mark-monk-hubbard-gallery-show/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "This Old Ledge: Milano Centrale",
-    "link": "https://www.thrashermagazine.com/articles/videos/this-old-ledge-milano-centrale/",
+    "title": "Central's \"The Return of the Living Shred\" Event",
+    "link": "https://www.thrashermagazine.com/articles/events/central-s-the-return-of-the-living-shred-event/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Vlad Pirat's Toy Machine Guest Board",
-    "link": "https://www.thrashermagazine.com/articles/trash/vlad-pirat-s-toy-machine-guest-board/",
+    "title": "Carew Ramos for Pepper Grip",
+    "link": "https://www.thrashermagazine.com/articles/trash/carew-ramos-for-pepper-grip/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Kang, Leal Shut Down 2026 World Skateboarding Tour Season Finale In Japan!",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3994-kang,-leal-shut-down-2026-world-skateboarding-tour-season-ender-in-japan.html",
+    "title": "Exposure 2026 Coming Soon",
+    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "From the World Skateboarding Tour to Skater Of The Year: Chloe Covell's Year Of Recognition!",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/4005-from-the-world-skateboarding-tour-to-skater-of-the-year-chloe-covell-s-year-of-recognition.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
   },
   {
-    "title": "Nov.6-8th PROJAM 2026",
-    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
+    "title": "Discipline",
+    "link": "https://www.worldskate.org/skateboarding.html",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "KickerClub"
-  },
-  {
-    "title": "Barry McGee's \"Another Round\" Art Opening",
-    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
+    "source": "World Skate"
   }
 ];
