@@ -28,32 +28,18 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Nov.6-8th PROJAM 2026",
-    "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "KickerClub"
-  },
-  {
-    "title": "San Pedro Skatepark Association Fundraiser",
-    "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
+    "title": "Innercity's Grand Reopening Event",
+    "link": "https://www.thrashermagazine.com/articles/events/innercity-s-grand-reopening-event/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Discipline",
+    "title": "Skateboarding",
     "link": "https://www.worldskate.org/skateboarding.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
-  },
-  {
-    "title": "Tired's \"Minor Theft Bike\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/tired-s-minor-theft-bike-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
   },
   {
     "title": "The Art of Mark \"Monk\" Hubbard Gallery Show",
@@ -63,8 +49,22 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "SOTY Party 2026 Photos",
-    "link": "https://www.thrashermagazine.com/articles/soty-party-2026-photos/",
+    "title": "Central's \"The Return of the Living Shred\" Event",
+    "link": "https://www.thrashermagazine.com/articles/events/central-s-the-return-of-the-living-shred-event/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Dec.5th Finding Vision Tokyo",
+    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "KickerClub"
+  },
+  {
+    "title": "This Old Ledge: Milano Centrale",
+    "link": "https://www.thrashermagazine.com/articles/videos/this-old-ledge-milano-centrale/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
