@@ -28,6 +28,27 @@ const newsData = [
     "source": "World Skate"
   },
   {
+    "title": "Brandon Valjalo's \"Salvation Backpack\" Shorty's Part",
+    "link": "https://www.thrashermagazine.com/articles/trash/brandon-valjalo-s-salvation-backpack-shorty-s-part/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Henry's Florida Events",
+    "link": "https://www.thrashermagazine.com/articles/trash/henry-s-florida-events/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "Wolfpat's \"Half Stack\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/wolfpat-s-half-stack-video/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
     "title": "Nov.6-8th PROJAM 2026",
     "link": "https://www.kickerclub.com/2026/10/nov-6-8th-projam-2026/",
     "score": 0,
@@ -35,36 +56,15 @@ const newsData = [
     "source": "KickerClub"
   },
   {
+    "title": "Kang, Leal Shut Down 2026 World Skateboarding Tour Season Finale In Japan!",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3994-kang,-leal-shut-down-2026-world-skateboarding-tour-season-ender-in-japan.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
     "title": "San Pedro Skatepark Association Fundraiser",
     "link": "https://www.thrashermagazine.com/articles/events/san-pedro-skatepark-association-fundraiser/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Dec.5th Finding Vision Tokyo",
-    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "KickerClub"
-  },
-  {
-    "title": "From the World Skateboarding Tour to Skater Of The Year: Chloe Covell's Year Of Recognition!",
-    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/4005-from-the-world-skateboarding-tour-to-skater-of-the-year-chloe-covell-s-year-of-recognition.html",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "World Skate"
-  },
-  {
-    "title": "Discipline",
-    "link": "https://www.worldskate.org/skateboarding.html",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "World Skate"
-  },
-  {
-    "title": "Barry McGee's \"Another Round\" Art Opening",
-    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
