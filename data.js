@@ -28,6 +28,20 @@ const newsData = [
     "source": "World Skate"
   },
   {
+    "title": "Discipline",
+    "link": "https://www.worldskate.org/skateboarding.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
+  },
+  {
+    "title": "RIP IN PEACE: Rob Hoovis",
+    "link": "https://www.thrashermagazine.com/articles/rip-in-peace-rob-hoovis/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
     "title": "Kang, Leal Shut Down 2026 World Skateboarding Tour Season Finale In Japan!",
     "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3994-kang,-leal-shut-down-2026-world-skateboarding-tour-season-ender-in-japan.html",
     "score": 0,
@@ -42,31 +56,17 @@ const newsData = [
     "source": "Thrasher"
   },
   {
-    "title": "Out There: Lucas Puig",
-    "link": "https://www.thrashermagazine.com/articles/videos/out-there-lucas-puig/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Barry McGee's \"Another Round\" Art Opening",
-    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Tired's \"Minor Theft Bike\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/tired-s-minor-theft-bike-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
     "title": "From the World Skateboarding Tour to Skater Of The Year: Chloe Covell's Year Of Recognition!",
     "link": "https://www.worldskate.org/skateboarding/news-skateboarding/4005-from-the-world-skateboarding-tour-to-skater-of-the-year-chloe-covell-s-year-of-recognition.html",
     "score": 0,
     "summary": "滑板资讯",
     "source": "World Skate"
+  },
+  {
+    "title": "Wolfpat's \"Half Stack\" Video",
+    "link": "https://www.thrashermagazine.com/articles/trash/wolfpat-s-half-stack-video/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
   }
 ];
