@@ -28,20 +28,6 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Henry's Florida Events",
-    "link": "https://www.thrashermagazine.com/articles/trash/henry-s-florida-events/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
-    "title": "Wolfpat's \"Half Stack\" Video",
-    "link": "https://www.thrashermagazine.com/articles/trash/wolfpat-s-half-stack-video/",
-    "score": 0,
-    "summary": "滑板资讯",
-    "source": "Thrasher"
-  },
-  {
     "title": "Kang, Leal Shut Down 2026 World Skateboarding Tour Season Finale In Japan!",
     "link": "https://www.worldskate.org/skateboarding/news-skateboarding/3994-kang,-leal-shut-down-2026-world-skateboarding-tour-season-ender-in-japan.html",
     "score": 0,
@@ -49,24 +35,38 @@ const newsData = [
     "source": "World Skate"
   },
   {
-    "title": "Tom K + Spanky's \"Partners in Crime\" Video",
-    "link": "https://www.thrashermagazine.com/articles/videos/tom-k-spanky-s-partners-in-crime-video/",
+    "title": "Brandon Valjalo's \"Salvation Backpack\" Shorty's Part",
+    "link": "https://www.thrashermagazine.com/articles/trash/brandon-valjalo-s-salvation-backpack-shorty-s-part/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Exposure 2026 Coming Soon",
-    "link": "https://www.thrashermagazine.com/articles/trash/exposure-2026-coming-soon/",
+    "title": "Out There: Lucas Puig",
+    "link": "https://www.thrashermagazine.com/articles/videos/out-there-lucas-puig/",
     "score": 0,
     "summary": "滑板资讯",
     "source": "Thrasher"
   },
   {
-    "title": "Dec.5th Finding Vision Tokyo",
-    "link": "https://www.kickerclub.com/2026/12/dec-5th-finding-vision-tokyo/",
+    "title": "Barry McGee's \"Another Round\" Art Opening",
+    "link": "https://www.thrashermagazine.com/articles/trash/barry-mcgee-s-another-round-art-opening/",
     "score": 0,
     "summary": "滑板资讯",
-    "source": "KickerClub"
+    "source": "Thrasher"
+  },
+  {
+    "title": "Tired's \"Minor Theft Bike\" Video",
+    "link": "https://www.thrashermagazine.com/articles/videos/tired-s-minor-theft-bike-video/",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "Thrasher"
+  },
+  {
+    "title": "From the World Skateboarding Tour to Skater Of The Year: Chloe Covell's Year Of Recognition!",
+    "link": "https://www.worldskate.org/skateboarding/news-skateboarding/4005-from-the-world-skateboarding-tour-to-skater-of-the-year-chloe-covell-s-year-of-recognition.html",
+    "score": 0,
+    "summary": "滑板资讯",
+    "source": "World Skate"
   }
 ];
